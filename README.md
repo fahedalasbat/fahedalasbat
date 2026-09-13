@@ -33,7 +33,6 @@ I design and build practical software systems that help businesses organize oper
 | Automation Workflow Demo | Demo / In progress | Example workflows for task routing, notifications, and process automation |
 | CRM Pipeline Demo | Demo / In progress | Lead tracking, pipeline stages, customer notes, and follow-up management |
 | Business AI Assistant Demo | Demo / In progress | AI-assisted support for business questions, tasks, and internal workflows |
-| CANIQ AI | Private / in progress | Private product work currently under development |
 | AMIROS Dashboard | Private / in progress | Private dashboard work currently under development |
 
 ## Areas of Focus
